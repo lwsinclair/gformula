@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_gformula_create_sample_binsurv",
+  "source_file": "SAS-examples/gformula-052919/example1.sas",
+  "source_blob_sha": "1d14d95b4717555b4641b2d4f674948841a12fd1",
+  "source_commit": "f4b50e1efcf158a4bd62a974c192004ea2f10a6c",
+  "tier": "real_data",
+  "notes": "example1 %create_sample: seeded RNG builds 8-period hbp/act covariate histories with lags, truncates at first dia/censlost/dead event; PROC MEANS summarizes. No external data; macro caller is the repo code verbatim."
+}

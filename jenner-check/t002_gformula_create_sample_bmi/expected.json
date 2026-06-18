@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-06-18T14:16:42.062917+00:00",
+  "_captured_run_id": "r_019edb1718e474538a97b801086e1d34",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sample (100 rows, 17 columns).",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

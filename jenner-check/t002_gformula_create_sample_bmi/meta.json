@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_gformula_create_sample_bmi",
+  "source_file": "SAS-examples/gformula-052919/example2.sas",
+  "source_blob_sha": "e1990a7f5b44a8b0ab50b5783bdab93aadd934a1",
+  "source_commit": "f4b50e1efcf158a4bd62a974c192004ea2f10a6c",
+  "tier": "real_data",
+  "notes": "example2 %create_sample(event=dia): adds continuous BMI trajectory and macro %if/%else branching that compiles event-specific truncation and outcomes; 12-period arrays; PROC MEANS summarizes."
+}
